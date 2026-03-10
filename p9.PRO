@@ -1,0 +1,10 @@
+domains
+    list=integer*
+predicates
+    nele(list,integer,list)
+clauses
+     nele([H|_],1,X):-
+     X=[H].
+     NELE([_|T],N,X):-
+     N1=N-1,
+     nele(T,N1,X).

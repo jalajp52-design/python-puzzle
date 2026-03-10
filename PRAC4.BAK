@@ -1,0 +1,10 @@
+domains
+disease,indication=symbol
+predicates
+symptom(disease,indication)
+clauses
+symptom(malaria,high_fever).
+symptom(malaria,body_ache).
+symptom(flu,rummy_nose).
+symptom(flu,mid_fever).
+symptom(flu,body_ache).

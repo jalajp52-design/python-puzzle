@@ -1,0 +1,14 @@
+domains
+ilist = integer*
+
+predicates
+  wlist(ilist)
+  write_n(ilist,integer,integer)
+
+clauses
+
+  wlist(X) :-
+        nl,
+        write("TYPE N VALUE"),n1,
+        readint(N),n1,
+        write_n(X, N, 1).
